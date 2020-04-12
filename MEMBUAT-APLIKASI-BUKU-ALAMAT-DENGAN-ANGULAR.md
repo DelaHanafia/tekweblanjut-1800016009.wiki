@@ -73,6 +73,87 @@ Selanjutnya membuat Component baru untuk membuat desain dialog, melalui cmd tuli
 
 ![21](https://user-images.githubusercontent.com/62319882/79071906-57889280-7d08-11ea-9228-ff4f79ac0849.jpg)
 
+Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts, kode baru tersebut adalah :
+![22](https://user-images.githubusercontent.com/62319882/79072061-2fe5fa00-7d09-11ea-9534-7c0d0530a454.png)
 
+![23](https://user-images.githubusercontent.com/62319882/79072064-32e0ea80-7d09-11ea-8e0d-9f4255f2fee9.png)
 
+Karena komponen baru tersebut akan tampil sebagai Dialog maka perlu menambahkan komponen atribut EntryComponents yang ada di app.module.ts
+![24](https://user-images.githubusercontent.com/62319882/79072068-36747180-7d09-11ea-8f43-0033ed9055f8.png)
 
+b. Membuat desain HTML baru untuk tambah alamat baru. Pada file tambah-alamat.component.html  dibuatkan kode HTML seperti ini :
+![25](https://user-images.githubusercontent.com/62319882/79072120-83f0de80-7d09-11ea-94f3-14348d7cfd1a.png)
+![26](https://user-images.githubusercontent.com/62319882/79072122-86ebcf00-7d09-11ea-9d8d-3b4d6221717e.png)
+
+c. Menambahkan perintah untuk menampilkan dialog pada app.component.ts
+![27](https://user-images.githubusercontent.com/62319882/79072125-8a7f5600-7d09-11ea-82b5-6ed06f10cee2.png)
+![28](https://user-images.githubusercontent.com/62319882/79072128-8eab7380-7d09-11ea-86e2-720bfac9f202.png)
+
+d. Selanjutnya masuk ke file app.component.html. Tambahkan perintah ![29](https://user-images.githubusercontent.com/62319882/79072182-d3cfa580-7d09-11ea-8209-f401860d9bfc.png)
+seperti dibawah ini : 
+![30](https://user-images.githubusercontent.com/62319882/79072189-d7632c80-7d09-11ea-96e9-b2463f89f9f6.png)
+
+Hasilnya sebagai berikut:
+![31](https://user-images.githubusercontent.com/62319882/79072205-f497fb00-7d09-11ea-8034-8af46bd39b35.png)
+
+## 7. Dialog Detail Alamat.Buat komponen baru dengan menuliskan perintah di cmd : ng generate component detail-alamat, dan pastikan file detail-alamat sudah di berhasil dibuat
+a. Lalu, tambah kode HTML di detail-alamat.component.html
+![32](https://user-images.githubusercontent.com/62319882/79072311-9ae40080-7d0a-11ea-802e-c1eef151b51a.png)
+
+b. Tambahkan pula komponen DetailAlamatComponent pada EntryComponents dalam app.module.ts
+![33](https://user-images.githubusercontent.com/62319882/79072316-9e778780-7d0a-11ea-954e-be164852d6cd.png)
+![34](https://user-images.githubusercontent.com/62319882/79072320-a20b0e80-7d0a-11ea-9c8a-b2d4e18145b8.png)
+
+Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu
+![35](https://user-images.githubusercontent.com/62319882/79072324-a6372c00-7d0a-11ea-8c66-f17b1a685ea0.png)
+
+Hasilnya seperti ini :
+![36](https://user-images.githubusercontent.com/62319882/79072326-a9321c80-7d0a-11ea-9ec6-9976259b330b.png)
+
+c. Membuat Dialog Konfirmasi Hapus Data.Buat kmoponen dialog-konfirmasi menggunakan perintah berikut ini di cmd : ng g c dialog-konfirmasi
+Kemudian tambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts
+![37](https://user-images.githubusercontent.com/62319882/79072393-00d08800-7d0b-11ea-85ce-498e01a124b0.png)
+![38](https://user-images.githubusercontent.com/62319882/79072397-04640f00-7d0b-11ea-9b9c-0ea8e54dc2d9.png)
+![39](https://user-images.githubusercontent.com/62319882/79072399-07f79600-7d0b-11ea-892d-91f5b67affbb.png)
+
+Lalu tambahkan komponen Dialog-KonfirmasiComponents pada app.component.ts
+![40](https://user-images.githubusercontent.com/62319882/79072449-442af680-7d0b-11ea-90ea-6fd857da44eb.png)
+![41](https://user-images.githubusercontent.com/62319882/79072450-48571400-7d0b-11ea-8428-66fd7af4422e.png)
+
+Dan tambahkan kode HTML dialog-konfirmasi.html  sebagai berikut :
+![42](https://user-images.githubusercontent.com/62319882/79072454-4b520480-7d0b-11ea-8240-0ec53b8c3d96.png)
+
+Dan menambahkan fungsi konfirmasi()
+ Pada dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya,Hapus!
+![43](https://user-images.githubusercontent.com/62319882/79072508-83f1de00-7d0b-11ea-9e93-489034a5d6e2.png)
+
+Hasilnya sebagai berikut :
+![44](https://user-images.githubusercontent.com/62319882/79072509-86ecce80-7d0b-11ea-9184-2b54e3a3ed39.png)
+
+## 8. Membuat API menggunakan Codeigniter.
+Download file API dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP.Ubah nama folder menjadi rest-api. Dan pastikan isi folder rest-api sebagai berikut :
+![45](https://user-images.githubusercontent.com/62319882/79072553-c7e4e300-7d0b-11ea-8bc5-8f31c8b246e4.png)
+
+## 9. Mengatur Koneksi HTPP Angular.
+a. Pertama, perlu memasang modul HTTP pada app.module.ts seperti ini :
+![46](https://user-images.githubusercontent.com/62319882/79072578-f793eb00-7d0b-11ea-9fb2-9180f0edcd16.png)
+![47](https://user-images.githubusercontent.com/62319882/79072580-fb277200-7d0b-11ea-9f77-11a7a192fcf6.png)
+
+b. Kemudian membuat api.service.ts dengan menjalankan perintah berikut di cmd :
+![48](https://user-images.githubusercontent.com/62319882/79072585-037fad00-7d0c-11ea-8e74-0b036e6ce716.jpg)
+
+c. Lalu tambahkan kode berikut ini pada file api.service.ts
+![49](https://user-images.githubusercontent.com/62319882/79072676-7b4dd780-7d0c-11ea-9de9-43a364fa2fd4.png)
+
+Setelah itu membuat fungsi pada ap.service.ts seperti ini:
+![50](https://user-images.githubusercontent.com/62319882/79072677-7f79f500-7d0c-11ea-8b87-e44aa3e75cc2.png)
+
+d. Lalu memanggil data pada server melalui komponen app.component.ts, tambahkan:
+![51](https://user-images.githubusercontent.com/62319882/79072726-be0faf80-7d0c-11ea-9f69-7454acc9998d.png)
+
+Jalankan aplikasi Angular dan periksa halaman console pada browser. Perhatikan pada bagian Network->Status atau localhost/rest-api/index.php/api/status
+![52](https://user-images.githubusercontent.com/62319882/79072728-c23bcd00-7d0c-11ea-9c12-f249f8fe39b9.jpg)
+
+Gambar diatas menunjukkan bahwa permintaan data dari aplikasi Angular sudah berjalan dengan baik.
+
+## 10. Menampilkan Data Server.
