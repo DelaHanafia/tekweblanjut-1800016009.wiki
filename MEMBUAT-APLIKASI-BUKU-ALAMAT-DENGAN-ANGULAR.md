@@ -157,3 +157,114 @@ Jalankan aplikasi Angular dan periksa halaman console pada browser. Perhatikan p
 Gambar diatas menunjukkan bahwa permintaan data dari aplikasi Angular sudah berjalan dengan baik.
 
 ## 10. Menampilkan Data Server.
+a. Pertama, membuat Mysql database pada aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin.Buatlah database baru dengan nama buku_alamat
+![53](https://user-images.githubusercontent.com/62319882/79113601-71c77c80-7dab-11ea-829f-1576f6f307c6.jpg)
+
+Buatlah data sample dengan mengeksekusi kode sql berikut:
+![54](https://user-images.githubusercontent.com/62319882/79113606-755b0380-7dab-11ea-9fa3-16150422a6dc.jpg)
+
+b. Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter.Buka file aplication/config/database.php dan isikan buku_alamat pada atribut database
+![55](https://user-images.githubusercontent.com/62319882/79113613-78ee8a80-7dab-11ea-9f3c-a60a38b661f8.png)
+
+## 11. Menampilkan Data pada Aplikasi Angular
+a. Pertama, update file api.service.ts sehingga menjadi seperti kode :
+![56](https://user-images.githubusercontent.com/62319882/79113771-daaef480-7dab-11ea-88fc-5a30c1beba4e.png)
+
+b. Kedua, update file app.components.ts
+![57](https://user-images.githubusercontent.com/62319882/79113776-dda9e500-7dab-11ea-9906-b11a65322fcd.png)
+
+c. Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tersedia dengan memeriksa Network pada Browser
+![58](https://user-images.githubusercontent.com/62319882/79113782-e1d60280-7dab-11ea-846b-eb471e9a0f62.jpg)
+
+d. Ketiga update file app.component.html sehingga seperti :
+![59](https://user-images.githubusercontent.com/62319882/79113929-2c577f00-7dac-11ea-9032-430bfd4dd9c2.png)
+
+## 12. Menambah Data Baru.
+a. Pertama, buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti :
+![60](https://user-images.githubusercontent.com/62319882/79113936-311c3300-7dac-11ea-9d6b-44cd28b7e6c3.png)
+
+b. Kedua, buka file tambah-alamat.components.ts.Sesuaikan kode terhadap penambahan kode 
+![61](https://user-images.githubusercontent.com/62319882/79113948-35e0e700-7dac-11ea-8ae7-8ec55b2d7454.png)
+
+c. Ketiga, buka file tambah-alamat.component.html dan sesuaikan kode berikut:
+![62](https://user-images.githubusercontent.com/62319882/79114018-66c11c00-7dac-11ea-995c-a28d4c91463c.png)
+![63](https://user-images.githubusercontent.com/62319882/79114028-6aed3980-7dac-11ea-8b6d-571c5d3d1874.png)
+
+d. Keempat, tambahkan modul Form pada app.module.ts.Buka file tersebut dan sesuaikan kode :
+![64](https://user-images.githubusercontent.com/62319882/79114080-91ab7000-7dac-11ea-9666-73268d1a9ded.png)
+![65](https://user-images.githubusercontent.com/62319882/79114085-94a66080-7dac-11ea-83fa-e5c31ba13130.png)
+
+## 13. Membuat List Daftar Alamat Otomatis Diperbarui
+Buka file app.component.ts dan sesuaikan kode menjadi :
+![66](https://user-images.githubusercontent.com/62319882/79114192-d931fc00-7dac-11ea-87f1-4b2a72711b50.png)
+
+## 14. Menambahkan Data Baru
+a. Pertama, buka kembali file api.service.ts dan sesuaikan kode hingga menjadi seperti ini :
+![67](https://user-images.githubusercontent.com/62319882/79114195-dc2cec80-7dac-11ea-9e8f-f12c14408f33.png)
+
+b. Kedua, buka file tambah-alamat.componen.ts sesuaikan kode terhadap penambahan kode berikut:
+![68](https://user-images.githubusercontent.com/62319882/79114203-dfc07380-7dac-11ea-9a81-6afbe99b747e.png)
+
+c. Ketiga, buka file tambah-alamat.component.html dan sesuaikan hingga kode menjadi :
+![69](https://user-images.githubusercontent.com/62319882/79114265-0bdbf480-7dad-11ea-9c84-63e952a62fd1.png)
+![70](https://user-images.githubusercontent.com/62319882/79114274-11393f00-7dad-11ea-9ac1-fe9b28b755d8.png)
+
+d. Keempat, tambahkan modul Form pada app.module.ts.Buka file tersebut dan tambahkan :
+![71](https://user-images.githubusercontent.com/62319882/79114332-37f77580-7dad-11ea-8477-b063fb81cad2.png)
+![72](https://user-images.githubusercontent.com/62319882/79114335-3af26600-7dad-11ea-8616-08adfd9b1aaa.png)
+
+e. Kelima, buka aplikasi app.component.ts tambahkan kode komponen buatAlamat()
+![73](https://user-images.githubusercontent.com/62319882/79114519-af2d0980-7dad-11ea-8a43-c5c7fe5193d2.png)
+
+## 15. Menampilkan Data
+a. Pertama, sesuaikan trigger pada tombol yang membuka dialog detail pada file app.component.html
+![74](https://user-images.githubusercontent.com/62319882/79114527-b2c09080-7dad-11ea-9294-35ad3c343141.png)
+
+b. Kedua, buka file app.component.ts sesuaikan kode dengan kode:
+![75](https://user-images.githubusercontent.com/62319882/79114534-b5bb8100-7dad-11ea-9151-29a71f762fa7.png)
+
+c. Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi :
+![76](https://user-images.githubusercontent.com/62319882/79114644-fd420d00-7dad-11ea-96d6-a3b9a967d7b4.png)
+
+d. Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi :
+![77](https://user-images.githubusercontent.com/62319882/79114649-00d59400-7dae-11ea-9996-357bd9be2418.png)
+
+## 16. Memperbarui Data
+a. Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog dilengkapi dengan parameter item (editAlamat(item)
+![78](https://user-images.githubusercontent.com/62319882/79114783-5f027700-7dae-11ea-9f98-553d80873902.png)
+
+b. Kedua, sesuikan kode app.components.ts sehingga fungsi untuk menampilkan dialog fofmulir menjadi seperti ini :
+![79](https://user-images.githubusercontent.com/62319882/79114790-6295fe00-7dae-11ea-831a-32241f172c6c.png)
+
+c. Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti:
+![80](https://user-images.githubusercontent.com/62319882/79114796-66298500-7dae-11ea-9292-1d339711f582.png)
+
+d. Sesuaikan kode app.component.ts menjadi seperti :
+![81](https://user-images.githubusercontent.com/62319882/79114803-69247580-7dae-11ea-8030-c9395d7bd491.png)
+
+## 17. Menghapus Data
+Untuk menambahkan fungsi penghapus data, perlu melalukan modifikasi pada app.component.ts sesuaikan kode sehingga menjadi:
+![82](https://user-images.githubusercontent.com/62319882/79114987-e7811780-7dae-11ea-956b-001b06391548.png)
+
+Pastikan perintah hapus pada tombol sudah dilengkapi dengan parameter id data :
+![83](https://user-images.githubusercontent.com/62319882/79114994-ea7c0800-7dae-11ea-8fdc-858dfe3a9f00.png)
+
+## 18. Mendistibusikan Aplikasi ke Website
+Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut di cmd ng build –base-href ./
+Perintah tersebut akan menciptakan folder dist pada proyek angular. Folder tersebut pindahkan ke htdocs dan ubah nama menjadi buku-alamat. Dan pastikan isi folder sebagai berikut :
+![84](https://user-images.githubusercontent.com/62319882/79115002-ed76f880-7dae-11ea-9e54-6da6f4220f74.png)
+
+Jika sudah akses melalui browser dengan alamat localhost/buku-alamat
+![85](https://user-images.githubusercontent.com/62319882/79115080-1dbe9700-7daf-11ea-9bbe-3d106f34b638.png)
+
+## Eror yang di temukan
+1. Pada saat pembuatan detail-alamat, terjadi eror
+![86](https://user-images.githubusercontent.com/62319882/79115223-7d1ca700-7daf-11ea-92a6-ba647461ca35.jpg)
+Setelah di cek ternyata penempatan sintaks ada yang salah
+
+2. Alert Ya,Hapus! Pada menu DELETE tidak muncul ternyata harus ditambah kode HTML lagi seperti pada app.component.html
+![87](https://user-images.githubusercontent.com/62319882/79115229-8148c480-7daf-11ea-9726-453625931fab.jpg)
+
+3. Pada saat pembuatan database muncul eror
+![88](https://user-images.githubusercontent.com/62319882/79115234-8574e200-7daf-11ea-8f94-e373d263c187.jpg)
+Ternyata gara-gara di awal pembuatan database saya salah memberikan nama tabel kemudian saya buat database ulang dengan isi yg sama, namun malah muncul eror ternyata jika ada kesamaan isi id pada database tidak dapat diinput/akan muncul eror seperti gambar diatas, Atasi eror tersebut dengan DROP database lama.
